@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Store Building -->
+  <rect x="40" y="60" width="120" height="100" fill="#f5f5f5" stroke="#333" stroke-width="3" rx="5" ry="5"/>
+  
+  <!-- Store Front Window -->
+  <rect x="55" y="80" width="40" height="30" fill="#d1e7ff" stroke="#333" stroke-width="2" rx="2" ry="2"/>
+  
+  <!-- Store Front Door -->
+  <rect x="105" y="90" width="30" height="70" fill="#8b4513" stroke="#333" stroke-width="2" rx="2" ry="2"/>
+  <circle cx="110" cy="125" r="2" fill="#ffd700"/>
+  
+  <!-- Store Sign -->
+  <rect x="50" y="40" width="100" height="20" fill="#8bc34a" stroke="#333" stroke-width="2" rx="5" ry="5"/>
+  <text x="100" y="55" font-family="Arial" font-size="12" fill="white" text-anchor="middle" dominant-baseline="middle">FRESH VEGETABLES</text>
+  
+  <!-- Vegetable Display -->
+  <ellipse cx="75" cy="130" rx="20" ry="10" fill="#c8e6c9" stroke="#333" stroke-width="1"/>
+  
+  <!-- Vegetables -->
+  <circle cx="65" cy="125" r="5" fill="#f44336"/>  <!-- Tomato -->
+  <circle cx="75" cy="125" r="5" fill="#ff9800"/>  <!-- Orange -->
+  <circle cx="85" cy="125" r="5" fill="#4caf50"/>  <!-- Green vegetable -->
+  <ellipse cx="70" cy="135" rx="5" ry="3" fill="#9c27b0"/>  <!-- Eggplant -->
+  <ellipse cx="80" cy="135" rx="5" ry="3" fill="#ffeb3b"/>  <!-- Corn -->
+  
+  <!-- Awning -->
+  <path d="M40,60 Q100,30 160,60" fill="none" stroke="#689f38" stroke-width="3"/>
+  <path d="M40,60 Q100,40 160,60" fill="#dcedc8" stroke="#689f38" stroke-width="1"/>
+</svg>

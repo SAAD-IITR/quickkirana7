@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Background -->
+  <rect x="20" y="40" width="160" height="120" rx="10" ry="10" fill="#ffcdd2" stroke="#f44336" stroke-width="3"/>
+  
+  <!-- Flash Icon -->
+  <path d="M60,60 L50,90 L70,90 L60,130 L80,90 L60,90 Z" fill="#ffeb3b" stroke="#f57f17" stroke-width="2"/>
+  
+  <!-- Flash Sale Text -->
+  <text x="120" y="70" font-family="Arial" font-size="18" font-weight="bold" fill="#d50000" text-anchor="middle">FLASH SALE</text>
+  
+  <!-- Timer Background -->
+  <rect x="90" y="80" width="60" height="25" rx="5" ry="5" fill="#ffffff" stroke="#d50000" stroke-width="2"/>
+  
+  <!-- Timer Text -->
+  <text x="120" y="97" font-family="Arial" font-size="14" font-weight="bold" fill="#d50000" text-anchor="middle">03:45:22</text>
+  
+  <!-- Offer Description -->
+  <text x="120" y="120" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Hurry! Limited time offer</text>
+  <text x="120" y="135" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Up to 50% off</text>
+  
+  <!-- Decorative Elements -->
+  <path d="M20,100 L180,100" stroke="#f44336" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Lightning Bolts -->
+  <path d="M30,70 L35,60 L30,65 L35,55" fill="none" stroke="#ffeb3b" stroke-width="2"/>
+  <path d="M170,70 L165,60 L170,65 L165,55" fill="none" stroke="#ffeb3b" stroke-width="2"/>
+  <path d="M30,130 L35,140 L30,135 L35,145" fill="none" stroke="#ffeb3b" stroke-width="2"/>
+  <path d="M170,130 L165,140 L170,135 L165,145" fill="none" stroke="#ffeb3b" stroke-width="2"/>
+</svg>

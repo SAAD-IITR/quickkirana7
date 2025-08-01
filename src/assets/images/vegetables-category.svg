@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="40" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  
+  <!-- Carrot -->
+  <path d="M35,35 L45,55 L55,35 Z" fill="#ff9800" stroke="#e65100" stroke-width="1"/>
+  <path d="M45,30 L43,35" stroke="#4caf50" stroke-width="1"/>
+  <path d="M45,30 L47,35" stroke="#4caf50" stroke-width="1"/>
+  <path d="M45,30 L45,35" stroke="#4caf50" stroke-width="1"/>
+  
+  <!-- Tomato -->
+  <circle cx="65" cy="45" r="10" fill="#f44336" stroke="#d32f2f" stroke-width="1"/>
+  <path d="M65,35 L65,38" stroke="#4caf50" stroke-width="1"/>
+  <path d="M65,35 Q68,36 67,38" stroke="#4caf50" stroke-width="1"/>
+  
+  <!-- Broccoli -->
+  <circle cx="35" cy="65" r="8" fill="#4caf50" stroke="#2e7d32" stroke-width="1"/>
+  <circle cx="32" cy="62" r="3" fill="#4caf50" stroke="#2e7d32" stroke-width="0.5"/>
+  <circle cx="38" cy="62" r="3" fill="#4caf50" stroke="#2e7d32" stroke-width="0.5"/>
+  <circle cx="35" cy="60" r="3" fill="#4caf50" stroke="#2e7d32" stroke-width="0.5"/>
+  <rect x="34" y="73" width="2" height="5" fill="#8d6e63" stroke="#5d4037" stroke-width="0.5"/>
+  
+  <!-- Eggplant -->
+  <path d="M60,60 Q70,65 65,75 Q55,80 55,70 Q55,65 60,60 Z" fill="#9c27b0" stroke="#6a1b9a" stroke-width="1"/>
+  <path d="M60,60 L62,57" stroke="#4caf50" stroke-width="1"/>
+</svg>

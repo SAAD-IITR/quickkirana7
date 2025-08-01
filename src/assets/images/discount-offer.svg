@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Background -->
+  <rect x="20" y="40" width="160" height="120" rx="10" ry="10" fill="#ffecb3" stroke="#ff9800" stroke-width="3"/>
+  
+  <!-- Discount Badge -->
+  <circle cx="50" cy="70" r="25" fill="#f44336" stroke="#d32f2f" stroke-width="2"/>
+  <text x="50" y="75" font-family="Arial" font-size="18" font-weight="bold" fill="white" text-anchor="middle">25%</text>
+  <text x="50" y="90" font-family="Arial" font-size="10" fill="white" text-anchor="middle">OFF</text>
+  
+  <!-- Offer Title -->
+  <text x="120" y="70" font-family="Arial" font-size="16" font-weight="bold" fill="#e65100" text-anchor="middle">SPECIAL OFFER</text>
+  
+  <!-- Offer Description -->
+  <text x="120" y="90" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Get 25% off on all</text>
+  <text x="120" y="105" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">grocery items</text>
+  
+  <!-- Validity -->
+  <text x="120" y="130" font-family="Arial" font-size="10" fill="#555" text-anchor="middle">Valid until: 31 Aug 2023</text>
+  
+  <!-- Decorative Elements -->
+  <path d="M20,100 L180,100" stroke="#ff9800" stroke-width="1" stroke-dasharray="5,5"/>
+  <path d="M100,40 L100,160" stroke="#ff9800" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Shopping Bag Icon -->
+  <path d="M150,130 L160,130 L158,150 L152,150 Z" fill="#ff9800" stroke="#e65100" stroke-width="1"/>
+  <path d="M149,130 Q155,120 161,130" fill="none" stroke="#e65100" stroke-width="1"/>
+</svg>

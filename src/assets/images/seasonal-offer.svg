@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- Background -->
+  <rect x="20" y="40" width="160" height="120" rx="10" ry="10" fill="#e8f5e9" stroke="#4caf50" stroke-width="3"/>
+  
+  <!-- Season Icon - Umbrella for Monsoon/Leaf for Autumn/Snowflake for Winter/Sun for Summer -->
+  <circle cx="50" cy="80" r="25" fill="#81c784" stroke="#388e3c" stroke-width="2"/>
+  
+  <!-- Seasonal Icon (Leaf for example) -->
+  <path d="M40,70 Q50,60 60,70 Q70,80 60,90 Q50,100 40,90 Q30,80 40,70 Z" fill="#1b5e20" stroke="#388e3c" stroke-width="1"/>
+  <path d="M40,70 Q50,80 60,90" fill="none" stroke="#388e3c" stroke-width="1"/>
+  <path d="M40,90 Q50,80 60,70" fill="none" stroke="#388e3c" stroke-width="1"/>
+  
+  <!-- Offer Title -->
+  <text x="120" y="70" font-family="Arial" font-size="16" font-weight="bold" fill="#1b5e20" text-anchor="middle">SEASONAL OFFER</text>
+  
+  <!-- Offer Description -->
+  <text x="120" y="90" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">Fresh seasonal products</text>
+  <text x="120" y="105" font-family="Arial" font-size="12" fill="#333" text-anchor="middle">at special prices</text>
+  
+  <!-- Validity -->
+  <text x="120" y="130" font-family="Arial" font-size="10" fill="#555" text-anchor="middle">Limited time seasonal offer</text>
+  
+  <!-- Decorative Elements -->
+  <path d="M20,100 L180,100" stroke="#4caf50" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Seasonal Decorations -->
+  <circle cx="30" cy="50" r="3" fill="#81c784"/>
+  <circle cx="170" cy="50" r="3" fill="#81c784"/>
+  <circle cx="30" cy="150" r="3" fill="#81c784"/>
+  <circle cx="170" cy="150" r="3" fill="#81c784"/>
+  
+  <!-- Small Leaves -->
+  <path d="M160,120 Q165,115 170,120 Q175,125 170,130 Q165,135 160,130 Q155,125 160,120 Z" fill="#a5d6a7" stroke="#388e3c" stroke-width="0.5"/>
+  <path d="M40,120 Q45,115 50,120 Q55,125 50,130 Q45,135 40,130 Q35,125 40,120 Z" fill="#a5d6a7" stroke="#388e3c" stroke-width="0.5"/>
+</svg>

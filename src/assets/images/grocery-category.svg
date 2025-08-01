@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="40" fill="#e8f5e9" stroke="#4caf50" stroke-width="2"/>
+  
+  <!-- Grocery Bag -->
+  <path d="M35,35 L35,70 L65,70 L65,35 Z" fill="#a5d6a7" stroke="#388e3c" stroke-width="2"/>
+  
+  <!-- Bag Handles -->
+  <path d="M35,35 Q40,25 50,35" fill="none" stroke="#388e3c" stroke-width="2"/>
+  <path d="M65,35 Q60,25 50,35" fill="none" stroke="#388e3c" stroke-width="2"/>
+  
+  <!-- Grocery Items -->
+  <rect x="40" y="40" width="5" height="10" fill="#ffeb3b" stroke="#388e3c" stroke-width="1"/>  <!-- Pasta/Box -->
+  <circle cx="55" cy="45" r="5" fill="#f44336" stroke="#388e3c" stroke-width="1"/>  <!-- Apple/Tomato -->
+  <rect x="45" y="55" width="10" height="5" fill="#90caf9" stroke="#388e3c" stroke-width="1"/>  <!-- Milk/Box -->
+</svg>

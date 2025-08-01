@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="40" fill="#e3f2fd" stroke="#2196f3" stroke-width="2"/>
+  
+  <!-- Milk Bottle -->
+  <path d="M40,30 L40,35 L35,40 L35,70 L65,70 L65,40 L60,35 L60,30 Z" fill="#ffffff" stroke="#1976d2" stroke-width="2"/>
+  
+  <!-- Bottle Cap -->
+  <rect x="45" y="25" width="10" height="5" fill="#bbdefb" stroke="#1976d2" stroke-width="1"/>
+  
+  <!-- Milk Level -->
+  <path d="M35,55 L65,55" stroke="#1976d2" stroke-width="1" stroke-dasharray="2,2"/>
+  
+  <!-- Milk Splash -->
+  <path d="M45,45 Q50,35 55,45" fill="none" stroke="#1976d2" stroke-width="1"/>
+  <path d="M40,50 Q50,40 60,50" fill="none" stroke="#1976d2" stroke-width="1"/>
+  
+  <!-- Dairy Text -->
+  <text x="50" y="65" font-family="Arial" font-size="8" font-weight="bold" fill="#1976d2" text-anchor="middle">MILK</text>
+</svg>
